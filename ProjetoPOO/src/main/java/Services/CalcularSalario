@@ -1,0 +1,8 @@
+package services;
+
+import atributos.Dependentes;
+import java.util.List;
+
+public interface CalcularSalario {
+    double calcularSalario(double salarioBruto, List<Dependentes> dependentes);
+}
